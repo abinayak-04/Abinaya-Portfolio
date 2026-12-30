@@ -1,0 +1,80 @@
+*{
+    
+}
+.logo{
+    color: #C9A646;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+body{
+    background-color: #121212;
+    color: #F5F1E8;
+}
+#home{
+    min-height: 80vh;
+}
+a:hover {
+    color: gold;
+}
+nav a{
+    color: #F5F1E8;
+    text-decoration: none;
+    font-size: 15px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+header {
+    padding: 20px 8%;
+}
+h1 {
+    margin-bottom: 20px;
+}
+.home-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+.intro {
+    max-width: 700px;
+    line-height: 1.8;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 20px auto;
+}
+.pic img{
+    height: 300px;
+    width: 250px;
+    border-radius:50%;
+    border: 3px solid #C9A646;
+    object-fit: cover;
+    box-shadow: 0px 0px 15px rgba(201, 166, 70, 0.35);
+    transition: 0.3s;
+}
+.pic img:hover{
+    transform: scale(1.10);
+}
+.contact-btn{
+    background-color: #C9A646;
+    color: #121212;
+    padding: 12px 25px;
+    border: 1px solid #F5F1E8;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.contact-btn:hover{
+    background-color: #121212;
+    color: #C9A646;
+    cursor: pointer;
+}
