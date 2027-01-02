@@ -103,6 +103,7 @@ nav ul li a:hover::after {
     align-items: center;
     justify-content: space-between;
     gap: 60px;
+    text-align: justify;
 }
 
 .intro {
